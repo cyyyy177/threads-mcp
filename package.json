@@ -1,0 +1,1 @@
+{"name": "threads-mcp", "private": true, "scripts": {"deploy": "npx wrangler deploy", "dev": "npx wrangler dev", "test": "node test/test.mjs"}, "type": "module", "version": "1.1.0"}

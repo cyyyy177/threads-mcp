@@ -1,0 +1,15 @@
+name = "threads-mcp"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+# "1" = 官方 token 没配/搜不到公开帖时，用公开网页兜底搜索（非官方，可能被限流）
+# "0" = 只用官方 API
+THREADS_PUBLIC_FALLBACK = "1"
+
+# Secrets 不要写在这里。用下面命令或 Cloudflare 网页后台添加：
+#   npx wrangler secret put MCP_API_KEY
+#   npx wrangler secret put THREADS_ACCESS_TOKEN
+#   npx wrangler secret put THREADS_APP_ID
+#   npx wrangler secret put THREADS_APP_SECRET
